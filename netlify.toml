@@ -1,0 +1,10 @@
+# The website lives in yam-site/ and is already built (plain HTML/CSS/JS),
+# so the host only needs to publish that folder. No build command is needed.
+[build]
+  command = ""
+  publish = "yam-site"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
